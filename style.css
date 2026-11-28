@@ -1,0 +1,191 @@
+
+/* LIQUOR BUDGET & EXPENSE - DARK DESIGN */
+
+:root {
+    --bg: #120B06;
+    --card: #1E140A;
+    --gold: #D9A441;
+    --white: #FFFFFF;
+    --muted: #CBBFAE;
+    --dim: #8A7D6B;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: Inter, Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.app-container {
+    max-width: 480px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 20px 16px 90px;
+}
+
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0 25px;
+}
+
+.app-header h2 {
+    color: var(--gold);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    font-family: inherit;
+}
+
+.app-header button {
+    background: var(--card);
+    color: var(--gold);
+    padding: 12px;
+    border-radius: 14px;
+}
+
+.screen {
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+h1 {
+    font-size: 27px;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+p {
+    color: var(--muted);
+    margin: 10px 0;
+    line-height: 1.5;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid #392817;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 15px 0;
+    box-shadow: 0 5px 15px #00000030;
+}
+
+.card h2 {
+    color: var(--gold);
+    font-size: 25px;
+}
+
+input {
+    width: 100%;
+    background: var(--card);
+    color: var(--white);
+    border: 1px solid #59432A;
+    border-radius: 12px;
+    padding: 14px;
+    margin: 10px 0;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--gold);
+}
+
+input[type="checkbox"],
+input[type="range"] {
+    width: auto;
+    accent-color: var(--gold);
+}
+
+label {
+    display: block;
+    color: var(--muted);
+    margin: 12px 0;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 14px;
+    background: var(--gold);
+    color: #120B06;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.primary-btn:hover {
+    background: #F0BD55;
+    transform: translateY(-2px);
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 480px;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px 5px;
+    background: #1E140A;
+    border-top: 1px solid #59432A;
+    z-index: 100;
+}
+
+.bottom-nav button {
+    background: transparent;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 8px 5px;
+}
+
+.bottom-nav button:hover {
+    color: var(--gold);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 360px) {
+    h1 {
+        font-size: 23px;
+    }
+
+    .app-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}

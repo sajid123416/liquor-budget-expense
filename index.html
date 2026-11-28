@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#120B06">
+    <title>Liquor Budget & Expense</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- HEADER -->
+    <header class="app-header">
+        <h2>Liquor Budget</h2>
+        <button id="profileBtn" aria-label="Open profile">👤</button>
+    </header>
+
+    <!-- 01 REGISTRATION & LOGIN -->
+    <section class="screen active" id="login">
+        <h1>Welcome</h1>
+        <p>Manage your budget and expenses</p>
+        <input type="tel" placeholder="Enter mobile number">
+        <label>
+            <input type="checkbox" id="ageCheck">
+            I confirm that I meet the legal drinking age
+            applicable in my location.
+        </label>
+        <button class="primary-btn">Continue with OTP</button>
+    </section>
+
+    <!-- 02 HOME DASHBOARD -->
+    <section class="screen" id="home">
+        <h1>Dashboard</h1>
+
+        <div class="card">
+            <p>Wallet Balance</p>
+            <h2>₹3,500</h2>
+            <p>Bank Account ••••4521</p>
+        </div>
+
+        <div class="card">
+            <h3>Monthly Budget</h3>
+            <h2>₹5,000</h2>
+            <p>Spent: ₹3,000</p>
+            <p>Remaining: ₹2,000</p>
+            <p>Usage: 60%</p>
+        </div>
+
+        <div class="card">
+            <h3>Annual Budget</h3>
+            <h2>₹60,000</h2>
+            <p>Spent: ₹24,000</p>
+            <p>Remaining: ₹36,000</p>
+        </div>
+    </section>
+
+    <!-- 03 BUDGET SETTINGS -->
+    <section class="screen" id="budget">
+        <h1>Budget Settings</h1>
+
+        <label>Monthly Budget</label>
+        <input type="range" min="2000" max="20000"
+               value="5000" id="monthlyBudget">
+
+        <p>Monthly: <span id="monthlyValue">₹5,000</span></p>
+        <p>Annual: <span id="annualValue">₹60,000</span></p>
+
+        <label>Minimum Bottle Price</label>
+        <input type="number" value="500">
+
+        <label>Maximum Bottle Price</label>
+        <input type="number" value="5000">
+
+        <p>Alert at 80%</p>
+        <p>Hard stop at 100%</p>
+
+        <button class="primary-btn">Save Budget</button>
+    </section>
+
+    <!-- 04 LIQUOR SEARCH & DIRECTORY -->
+    <section class="screen" id="search">
+        <h1>Search Directory</h1>
+        <input type="search" placeholder="Search products...">
+        <div class="card">Whisky</div>
+        <div class="card">Wine</div>
+        <div class="card">Beer</div>
+        <div class="card">Other Products</div>
+    </section>
+
+    <!-- 05 PRICE COMPARISON -->
+    <section class="screen" id="comparison">
+        <h1>Price Comparison</h1>
+        <div class="card">
+            <h3>Compare Shop Prices</h3>
+            <p>Shop A — ₹1,200</p>
+            <p>Shop B — ₹1,350</p>
+            <p>Shop C — ₹1,250</p>
+        </div>
+    </section>
+
+    <!-- 06 NEARBY SHOP FINDER -->
+    <section class="screen" id="shops">
+        <h1>Nearby Shop Finder</h1>
+        <input type="search" placeholder="Enter your location">
+        <div class="card">Nearby Shop 1</div>
+        <div class="card">Nearby Shop 2</div>
+    </section>
+
+    <!-- 07 COST CALCULATOR -->
+    <section class="screen" id="calculator">
+        <h1>Cost Calculator</h1>
+        <input type="number" id="price" placeholder="Price">
+        <input type="number" id="quantity" placeholder="Quantity">
+        <button class="primary-btn" id="calculateBtn">Calculate</button>
+        <h2 id="totalCost">Total: ₹0</h2>
+    </section>
+
+    <!-- 08 WALLET MANAGEMENT -->
+    <section class="screen" id="wallet">
+        <h1>My Wallet</h1>
+        <div class="card">
+            <p>Available Balance</p>
+            <h2>₹3,500</h2>
+        </div>
+        <button class="primary-btn">Add Money</button>
+        <button class="primary-btn">Withdraw</button>
+    </section>
+
+    <!-- 09 BANK ACCOUNT & UPI -->
+    <section class="screen" id="bank">
+        <h1>Bank Account & UPI</h1>
+        <div class="card">
+            <p>Bank Account</p>
+            <h3>•••• 4521</h3>
+        </div>
+        <input type="text" placeholder="Enter UPI ID">
+        <button class="primary-btn">Link UPI</button>
+    </section>
+
+    <!-- 10 SCAN & PAY -->
+    <section class="screen" id="payment">
+        <h1>Scan & Pay</h1>
+        <div class="card">
+            <h2>QR Scanner</h2>
+            <p>Camera scanning interface</p>
+        </div>
+        <input type="number" value="1500" id="paymentAmount">
+        <button class="primary-btn">Pay Now</button>
+        <p>Payment amount: ₹1,500</p>
+    </section>
+
+    <!-- 11 GROUP COST SHARING -->
+    <section class="screen" id="sharing">
+        <h1>Group Cost Sharing</h1>
+        <input type="number" placeholder="Total Amount" id="groupTotal">
+        <input type="number" placeholder="Number of Members" id="members">
+        <button class="primary-btn" id="splitBtn">Split Cost</button>
+        <h2 id="splitResult">Per Person: ₹0</h2>
+    </section>
+
+    <!-- 12 TRANSACTION HISTORY -->
+    <section class="screen" id="history">
+        <h1>Transaction History</h1>
+        <div class="card">
+            <p>Recent Transaction</p>
+            <h3>₹1,500</h3>
+            <p>Payment</p>
+        </div>
+    </section>
+
+    <!-- 13 REPORTS -->
+    <section class="screen" id="reports">
+        <h1>Monthly & Annual Reports</h1>
+        <div class="card">
+            <h3>Monthly Report</h3>
+            <p>Budget: ₹5,000</p>
+            <p>Spent: ₹3,000</p>
+        </div>
+        <div class="card">
+            <h3>Annual Report</h3>
+            <p>Budget: ₹60,000</p>
+            <p>Spent: ₹24,000</p>
+        </div>
+    </section>
+
+    <!-- 14 SUBSCRIPTION PLANS -->
+    <section class="screen" id="subscription">
+        <h1>Subscription Plans</h1>
+        <div class="card">
+            <h3>Free</h3>
+            <h2>₹0</h2>
+        </div>
+        <div class="card">
+            <h3>Premium</h3>
+            <h2>₹99/month</h2>
+            <p>₹999/year</p>
+        </div>
+        <div class="card">
+            <h3>Pro</h3>
+            <h2>₹199/month</h2>
+            <p>₹1,999/year</p>
+        </div>
+    </section>
+
+    <!-- 15 PROFILE & SETTINGS -->
+    <section class="screen" id="profile">
+        <h1>Profile & Settings</h1>
+        <div class="card">
+            <p>My Profile</p>
+            <p>Personal Information</p>
+            <p>Notifications</p>
+            <p>Privacy</p>
+            <p>Help & Support</p>
+        </div>
+        <button class="primary-btn">Logout</button>
+    </section>
+
+    <!-- BOTTOM NAVIGATION -->
+    <nav class="bottom-nav">
+        <button data-target="home">Home</button>
+        <button data-target="budget">Budget</button>
+        <button data-target="search">Search</button>
+        <button data-target="wallet">Wallet</button>
+        <button data-target="profile">Profile</button>
+    </nav>
+
+</div>
+
+<!-- Main JavaScript -->
+<script src="../js/app.js"></script>
+
+</body>
+</html>
